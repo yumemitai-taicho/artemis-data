@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "game": "4",
-  "targetRound": 7136,
-  "lastDraw": 7135,
+  "targetRound": 7137,
+  "lastDraw": 7136,
   "firstX": 10,
   "lastX": 60,
-  "generatedAt": "2026-12-14T10:45:40.690Z",
+  "generatedAt": "2026-12-15T10:51:10.179Z",
   "engineVersion": "0.3.7-Dev8",
   "rankingRuleVersion": "LunaTieBreak-v1",
   "tSelectionRuleVersion": "MoonTPoints-v1",
@@ -26,7 +26,7 @@
       "5": 34,
       "10": 11,
       "15": 14,
-      "20": 34
+      "20": 44
     }
   },
   "candidateTs": [
