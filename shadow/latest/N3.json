@@ -1,56 +1,56 @@
 {
   "schemaVersion": 1,
   "game": 3,
-  "targetRound": 7137,
-  "lastDraw": 7136,
-  "sourceHash": "6c072d6c547b0bf950235b614b87b39b44f38b5355553e078ee746385ea49ef5",
+  "targetRound": 7138,
+  "lastDraw": 7137,
+  "sourceHash": "cb6a2c4f539e1d425df0b768733a635fa5ee62e7f1503fe347c072ca00b58172",
   "engineVersion": "C74-bw070-sum-semantic-v1",
   "ranking": [
     [
       6,
       1,
-      8,
       2,
+      8,
+      0,
+      5,
+      3,
       4,
-      5,
-      0,
       9,
-      7,
-      3
+      7
     ],
     [
       6,
+      3,
+      8,
       0,
       1,
-      8,
-      3,
+      2,
       5,
       7,
-      2,
       9,
       4
     ],
     [
       6,
       3,
-      1,
-      0,
       9,
-      7,
-      8,
       5,
-      2,
-      4
+      8,
+      7,
+      0,
+      1,
+      4,
+      2
     ]
   ],
   "metrics": {
-    "all": 59.375,
+    "all": 61.111111111111114,
     "byPosition": [
-      62.5,
-      62.5,
-      53.125
+      66.66666666666667,
+      60,
+      56.666666666666664
     ],
-    "straight": 28.125,
-    "box": 56.25
+    "straight": 30,
+    "box": 60
   }
 }
