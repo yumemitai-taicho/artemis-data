@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "game": 3,
+  "targetRound": 7140,
+  "lastDraw": 7139,
+  "sourceHash": "6e274f59df82e316587d8d032eefab4ad56f09b6bbb059b48d57742f4e4d61b2",
+  "engineVersion": "C74-bw070-sum-semantic-v1",
+  "ranking": [
+    [
+      6,
+      8,
+      1,
+      4,
+      2,
+      9,
+      3,
+      5,
+      0,
+      7
+    ],
+    [
+      3,
+      7,
+      2,
+      6,
+      8,
+      1,
+      0,
+      9,
+      4,
+      5
+    ],
+    [
+      9,
+      3,
+      6,
+      0,
+      8,
+      2,
+      1,
+      7,
+      5,
+      4
+    ]
+  ],
+  "metrics": {
+    "all": 62.5,
+    "byPosition": [
+      68.75,
+      59.375,
+      59.375
+    ],
+    "straight": 31.25,
+    "box": 62.5
+  }
+}
