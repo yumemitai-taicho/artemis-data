@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T19:28:45+09:00",
-  "revision": "7145:2026/12/28",
+  "updatedAt": "2026-12-29T19:28:45+09:00",
+  "revision": "7146:2026/12/29",
   "games": {
     "numbers3": {
       "enabled": true,
       "displayName": "ナンバーズ3",
       "csv": "numbers3.csv",
-      "lastDrawNumber": 7145,
-      "lastDrawDate": "2026/12/28",
-      "recordCount": 7145,
-      "updatedAt": "2026-12-28T19:28:45+09:00",
+      "lastDrawNumber": 7146,
+      "lastDrawDate": "2026/12/29",
+      "recordCount": 7146,
+      "updatedAt": "2026-12-29T19:28:45+09:00",
       "source": "ts4-net"
     },
     "numbers4": {
       "enabled": true,
       "displayName": "ナンバーズ4",
       "csv": "numbers4.csv",
-      "lastDrawNumber": 7145,
-      "lastDrawDate": "2026/12/28",
-      "recordCount": 7145,
-      "updatedAt": "2026-12-28T19:28:45+09:00",
+      "lastDrawNumber": 7146,
+      "lastDrawDate": "2026/12/29",
+      "recordCount": 7146,
+      "updatedAt": "2026-12-29T19:28:45+09:00",
       "source": "ts4-net"
     }
   }
